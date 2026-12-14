@@ -24,9 +24,9 @@
 
 <p>مجموعهٔ <bdi>Persian HandWritten Digits</bdi> را کاربر <bdi>amirmahdiabbootalebi</bdi> در کگل با مجوز <bdi>CC0</bdi> منتشر کرده است. طبق توضیح سازنده، تصاویر با یک شبکهٔ مولد تخاصمی (GAN) برای شبیه‌سازی ظاهر دست‌خط فارسی تولید شده‌اند. مجموعه شامل ۱۵۰٬۰۰۰ تصویر ۲۸×۲۸ پیکسلی است و از هر رقم ۰ تا ۹ دقیقاً ۱۵٬۰۰۰ نمونه دارد.</p>
 
-<p><a href="https://github.com/ShayaMLD/Persian-Handwritten-Digit-Recognition/releases/download/dataset-v1/persian-handwritten-digits.zip">دانلود فایل ZIP دیتاست از گیت‌هاب</a> · <a href="https://www.kaggle.com/datasets/amirmahdiabbootalebi/persian-handwritten-digits">صفحهٔ اصلی دیتاست در کگل</a></p>
+<p><a href="https://www.kaggle.com/datasets/amirmahdiabbootalebi/persian-handwritten-digits">مشاهده و دانلود دیتاست از کگل</a></p>
 
-<p>برای آموزش با این داده‌ها، فایل ZIP را باز کنید و دو پوشهٔ <code>Train</code> و <code>Test</code> را در پوشهٔ <code>dataset</code> کنار <code>README.md</code> قرار دهید. هر تصویر یک رقم دارد و نام پوشهٔ آن برچسب رقم را مشخص می‌کند. بخش آموزش ۱۰۰٬۰۰۰ تصویر و بخش آزمون ۵۰٬۰۰۰ تصویر دارد.</p>
+<p>برای آموزش با این داده‌ها، از صفحهٔ کگل گزینهٔ <bdi>Download</bdi> را انتخاب کنید، فایل ZIP را از حالت فشرده خارج کنید و دو پوشهٔ <code>Train</code> و <code>Test</code> را در پوشهٔ <code>dataset</code> کنار <code>README.md</code> قرار دهید. هر تصویر یک رقم دارد و نام پوشهٔ آن برچسب رقم را مشخص می‌کند. بخش آموزش ۱۰۰٬۰۰۰ تصویر و بخش آزمون ۵۰٬۰۰۰ تصویر دارد.</p>
 <h2>آموزش دوبارهٔ مدل</h2>
 
 <p>برای آموزش، تصاویر برچسب‌دار خود را در پوشهٔ <code>dataset</code> در ریشهٔ پروژه قرار دهید. در هر دو بخش زیر ده زیرپوشه با نام‌های <code>class_0</code> تا <code>class_9</code> بسازید و تصویر هر رقم را در پوشهٔ همان رقم بگذارید. تصاویر آزمون را جدا از تصاویر آموزش انتخاب کنید.</p>
