@@ -1,0 +1,26 @@
+name: Publish dataset
+on:
+  push:
+    paths:
+      - .github/workflows/dataset.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify Kaggle archive
+        run: |
+          curl -fL --retry 3 'https://api.kaggle.com/api/v1/datasets/download/amirmahdiabbootalebi/persian-handwritten-digits?datasetVersionNumber=1' -o persian-handwritten-digits.zip
+          unzip -tq persian-handwritten-digits.zip
+          unzip -Z1 persian-handwritten-digits.zip | awk 'NR<=3 {print} /\.(jpg|png|jpeg)$/ {n++} END {print n; exit n!=150000}'
+      - name: Publish archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if ! gh release view dataset-v1 >/dev/null 2>&1; then
+            gh release create dataset-v1 --target "$GITHUB_SHA" --title "Persian HandWritten Digits" --notes "Dataset by amirmahdiabbootalebi (CC0). https://www.kaggle.com/datasets/amirmahdiabbootalebi/persian-handwritten-digits"
+          fi
+          gh release upload dataset-v1 persian-handwritten-digits.zip --clobber
